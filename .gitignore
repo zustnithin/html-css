@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated artefacts (regenerable by code; binary files stay local)
+models/*.joblib
+reports/figures/*.png
+
+# Notebooks / editors / OS
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+
+# Secrets / local env
+.env

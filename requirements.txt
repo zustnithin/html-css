@@ -1,0 +1,10 @@
+# Core (Day 1)
+numpy>=1.26
+pandas>=2.0
+# Modelling / charts / app (added as the 10-day build reaches them)
+scikit-learn>=1.4
+matplotlib>=3.8
+joblib>=1.3
+streamlit>=1.30
+# Tests
+pytest>=8.0
