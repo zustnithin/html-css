@@ -25,3 +25,30 @@ dictionary with simulated-data labelling, README written as a run manual.
   https://piotrlaczkowski.github.io/data-science-template/structure/
 - ML repository best practices:
   https://aigrants.in/topics/best-practices-for-machine-learning-github-repositories
+
+## Day 4 — 1 Jan 2027
+**Question:** Why is a dummy baseline (always predict the majority class)
+necessary before trusting a real model?
+
+**What I learned:**
+- A dummy classifier ignores the features and predicts by a simple rule,
+  so its score is the floor (lowest useful level) a real model must clear.
+- On imbalanced data (one class much bigger), accuracy flatters a useless
+  model: always predicting the majority class can score high while
+  catching none of the minority class.
+- Compare baseline and model on the same test split, and on metrics that
+  reward finding the minority class too: balanced accuracy, per-class
+  recall and ROC-AUC, not accuracy alone.
+- A model scoring below the dummy usually points to a pipeline bug or
+  features with no signal, so the baseline also tests the setup itself.
+
+**Applied today:** `src/train_baselines.py` trains Dummy
+(`strategy="most_frequent"`) and Logistic Regression through the same
+Day 3 preprocessing pipeline, on the same split. Dummy: 70.4% accuracy,
+50.0% balanced accuracy, 0% not-placed recall. Logistic Regression:
+75.1% accuracy, 64.7% balanced accuracy, 39.2% not-placed recall,
+ROC-AUC 0.783. Full notes in `docs/baseline-notes.md`.
+
+**Sources:**
+- https://generativeailab.org/l/data-science/beginners-guide-to-dummy-classifier-visual-examples-and-code/935/
+- https://mlhub.blog/mlhub-academy/baselines-and-why-to-start-simple-zzf7jsqs/
