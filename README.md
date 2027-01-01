@@ -21,7 +21,7 @@ Research notes: [`docs/research-log.md`](docs/research-log.md)
 |---|---|---|
 | 1 | Structure, data generation, data dictionary | ✅ Done (29 Dec 2026) |
 | 2 | EDA (exploratory data analysis) + charts | ✅ Done (30 Dec 2026) |
-| 3 | Leakage-safe preprocessing + feature engineering | ⏳ |
+| 3 | Leakage-safe preprocessing + feature engineering | ✅ Done (31 Dec 2026) |
 | 4 | Dummy baseline + Logistic Regression | ⏳ |
 | 5 | Model comparison + cross-validation | ⏳ |
 | 6 | Hyperparameter tuning + threshold analysis | ⏳ |
