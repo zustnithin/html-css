@@ -52,3 +52,34 @@ ROC-AUC 0.783. Full notes in `docs/baseline-notes.md`.
 **Sources:**
 - https://generativeailab.org/l/data-science/beginners-guide-to-dummy-classifier-visual-examples-and-code/935/
 - https://mlhub.blog/mlhub-academy/baselines-and-why-to-start-simple-zzf7jsqs/
+
+## Day 5 — 2 Jan 2027
+**Question:** How does cross-validation (testing on rotating folds) give a
+more honest score than one split?
+
+**What I learned:**
+- One split gives one noisy (luck-dependent) score: it changes with which
+  rows land in the test part, and it carries no error bar. Comparing two
+  models on one split can crown the luckier one, not the better one.
+- K-fold CV splits the training data into k folds and rotates: each fold
+  tests once, the other k−1 train. Every row is tested exactly once.
+  Report mean ± std (average plus spread), never one bare number.
+- For classification use stratified folds (same class % in every fold),
+  so no fold is accidentally easier. k = 5 or 10 is standard; 5 balances
+  reliability against training cost.
+- Use CV to choose the model/settings, and keep the final test set locked
+  for one final score. Tuning on the test set leaks information.
+- Putting preprocessing inside the pipeline means each fold re-learns
+  cleaning values from its own training part — CV stays leakage-safe.
+
+**Applied today:** `src/compare_models.py` runs stratified 5-fold CV
+(seed 42) on the 7,200 training students only, same folds and same Day 3
+pipeline for Logistic Regression, Random Forest, Gradient Boosting, SVM
+and KNN, ranked by balanced accuracy. Logistic Regression 65.8% ± 1.5%
+and Gradient Boosting 65.5% ± 1.9% tie at the top (gap smaller than the
+spread); KNN last at 62.5% ± 1.7%. Test set untouched. Full notes in
+`docs/model-comparison-notes.md`.
+
+**Sources:**
+- https://dataslope.com/courses/machine-learning-scikit-learn/cross-validation
+- https://www.quadco.ai/en/knowledge-center/cross-validation.html

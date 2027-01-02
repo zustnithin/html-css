@@ -1,0 +1,263 @@
+{
+  "data": "simulated (made by code), not real students",
+  "method": "5-fold stratified cross-validation on the 7200 training students only; 1,800 test students untouched",
+  "seed": 42,
+  "ranked_by": "balanced_accuracy_mean, then roc_auc_mean",
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "note": "learns a weight (importance number) per feature",
+      "folds": {
+        "accuracy": [
+          0.7681,
+          0.7681,
+          0.775,
+          0.7451,
+          0.7583
+        ],
+        "balanced_accuracy": [
+          0.6672,
+          0.6658,
+          0.6755,
+          0.6333,
+          0.6494
+        ],
+        "f1_placed": [
+          0.8473,
+          0.8476,
+          0.8519,
+          0.8337,
+          0.8422
+        ],
+        "roc_auc": [
+          0.7916,
+          0.7779,
+          0.795,
+          0.7637,
+          0.7718
+        ],
+        "recall_not_placed": [
+          0.4202,
+          0.4155,
+          0.4319,
+          0.3583,
+          0.3817
+        ]
+      },
+      "accuracy_mean": 0.7629,
+      "accuracy_std": 0.0104,
+      "balanced_accuracy_mean": 0.6582,
+      "balanced_accuracy_std": 0.0151,
+      "f1_placed_mean": 0.8446,
+      "f1_placed_std": 0.0062,
+      "roc_auc_mean": 0.78,
+      "roc_auc_std": 0.0118,
+      "recall_not_placed_mean": 0.4015,
+      "recall_not_placed_std": 0.0273
+    },
+    {
+      "model": "Gradient Boosting",
+      "note": "small trees added one by one, each fixing the previous trees' mistakes",
+      "folds": {
+        "accuracy": [
+          0.766,
+          0.759,
+          0.7694,
+          0.7375,
+          0.7583
+        ],
+        "balanced_accuracy": [
+          0.6684,
+          0.6553,
+          0.6757,
+          0.6217,
+          0.6521
+        ],
+        "f1_placed": [
+          0.8452,
+          0.8416,
+          0.8469,
+          0.8293,
+          0.8417
+        ],
+        "roc_auc": [
+          0.7916,
+          0.7712,
+          0.7811,
+          0.7525,
+          0.7533
+        ],
+        "recall_not_placed": [
+          0.4296,
+          0.4014,
+          0.446,
+          0.3372,
+          0.3911
+        ]
+      },
+      "accuracy_mean": 0.7581,
+      "accuracy_std": 0.0111,
+      "balanced_accuracy_mean": 0.6547,
+      "balanced_accuracy_std": 0.0186,
+      "f1_placed_mean": 0.8409,
+      "f1_placed_std": 0.0062,
+      "roc_auc_mean": 0.77,
+      "roc_auc_std": 0.0153,
+      "recall_not_placed_mean": 0.4011,
+      "recall_not_placed_std": 0.0374
+    },
+    {
+      "model": "Random Forest",
+      "note": "many decision trees vote together",
+      "folds": {
+        "accuracy": [
+          0.7688,
+          0.7458,
+          0.7569,
+          0.7354,
+          0.7444
+        ],
+        "balanced_accuracy": [
+          0.6697,
+          0.6358,
+          0.6552,
+          0.6263,
+          0.6382
+        ],
+        "f1_placed": [
+          0.8475,
+          0.8338,
+          0.8397,
+          0.8263,
+          0.832
+        ],
+        "roc_auc": [
+          0.7794,
+          0.7559,
+          0.7674,
+          0.7493,
+          0.7371
+        ],
+        "recall_not_placed": [
+          0.4272,
+          0.3662,
+          0.4061,
+          0.3583,
+          0.377
+        ]
+      },
+      "accuracy_mean": 0.7503,
+      "accuracy_std": 0.0115,
+      "balanced_accuracy_mean": 0.645,
+      "balanced_accuracy_std": 0.0155,
+      "f1_placed_mean": 0.8358,
+      "f1_placed_std": 0.0072,
+      "roc_auc_mean": 0.7578,
+      "roc_auc_std": 0.0146,
+      "recall_not_placed_mean": 0.387,
+      "recall_not_placed_std": 0.0258
+    },
+    {
+      "model": "SVM",
+      "note": "draws the widest possible boundary between the two classes",
+      "folds": {
+        "accuracy": [
+          0.7701,
+          0.7507,
+          0.7715,
+          0.741,
+          0.7583
+        ],
+        "balanced_accuracy": [
+          0.6544,
+          0.6236,
+          0.6506,
+          0.6113,
+          0.6386
+        ],
+        "f1_placed": [
+          0.8518,
+          0.8408,
+          0.8537,
+          0.8347,
+          0.8445
+        ],
+        "roc_auc": [
+          0.7538,
+          0.7395,
+          0.7494,
+          0.7172,
+          0.7261
+        ],
+        "recall_not_placed": [
+          0.3709,
+          0.3122,
+          0.3545,
+          0.2927,
+          0.3443
+        ]
+      },
+      "accuracy_mean": 0.7583,
+      "accuracy_std": 0.0116,
+      "balanced_accuracy_mean": 0.6357,
+      "balanced_accuracy_std": 0.0163,
+      "f1_placed_mean": 0.8451,
+      "f1_placed_std": 0.007,
+      "roc_auc_mean": 0.7372,
+      "roc_auc_std": 0.0138,
+      "recall_not_placed_mean": 0.3349,
+      "recall_not_placed_std": 0.0285
+    },
+    {
+      "model": "KNN",
+      "note": "copies the majority answer of the k nearest similar students",
+      "folds": {
+        "accuracy": [
+          0.7347,
+          0.7271,
+          0.725,
+          0.7007,
+          0.7063
+        ],
+        "balanced_accuracy": [
+          0.6428,
+          0.6374,
+          0.6305,
+          0.5962,
+          0.6171
+        ],
+        "f1_placed": [
+          0.8217,
+          0.8156,
+          0.8153,
+          0.8004,
+          0.8002
+        ],
+        "roc_auc": [
+          0.7059,
+          0.697,
+          0.7119,
+          0.683,
+          0.6562
+        ],
+        "recall_not_placed": [
+          0.4178,
+          0.4178,
+          0.3991,
+          0.3396,
+          0.3981
+        ]
+      },
+      "accuracy_mean": 0.7188,
+      "accuracy_std": 0.013,
+      "balanced_accuracy_mean": 0.6248,
+      "balanced_accuracy_std": 0.0167,
+      "f1_placed_mean": 0.8106,
+      "f1_placed_std": 0.0087,
+      "roc_auc_mean": 0.6908,
+      "roc_auc_std": 0.0198,
+      "recall_not_placed_mean": 0.3945,
+      "recall_not_placed_std": 0.0288
+    }
+  ]
+}

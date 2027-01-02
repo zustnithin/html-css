@@ -23,7 +23,7 @@ Research notes: [`docs/research-log.md`](docs/research-log.md)
 | 2 | EDA (exploratory data analysis) + charts | ✅ Done (30 Dec 2026) |
 | 3 | Leakage-safe preprocessing + feature engineering | ✅ Done (31 Dec 2026) |
 | 4 | Dummy baseline + Logistic Regression | ✅ Done (1 Jan 2027) |
-| 5 | Model comparison + cross-validation | ⏳ |
+| 5 | Model comparison + cross-validation | ✅ Done (2 Jan 2027) |
 | 6 | Hyperparameter tuning + threshold analysis | ⏳ |
 | 7 | Interpretation, error analysis, fairness | ⏳ |
 | 8 | Prediction app (Streamlit + CLI) | ⏳ |
